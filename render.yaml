@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: flask-calculator
+    env: python
+    rootDir: .
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    plan: free
+    autoDeploy: true
